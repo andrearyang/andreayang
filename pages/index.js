@@ -19,7 +19,7 @@ export default function Home() {
           <div className="font-normal text-black text-lg mt-2 lg:mt-4 mr-10">
             
             <h2>
-              I like writing, decorating rooms,
+              I love writing, decorating rooms,
               {' '}
               <a
                 href="/cell"
@@ -39,7 +39,7 @@ export default function Home() {
               >
                 community-accessible education in computational fields.
               </a>
-              &nbsp;I'm continually building, making, questioning, and learning. Feel free to explore my work or reach out—I'd love to share what I've been thinking about.
+              &nbsp;I'm continually making, questioning, and learning. Feel free to explore my work or reach out—I'd love to share what I've been thinking about.
             </h2>
             <div className="mt-4">
               <a
