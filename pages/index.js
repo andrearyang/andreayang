@@ -19,7 +19,7 @@ export default function Home() {
           <div className="font-normal text-black text-lg mt-2 lg:mt-4 mr-10">
             
             <h2>
-              I love writing, decorating rooms,
+              I love decorating rooms,
               {' '}
               <a
                 href="/cell"
@@ -27,7 +27,7 @@ export default function Home() {
               >
                 AI & computers, 
               </a>{' '}
-              computation, games, drawing, and probably too many other things to list here. I like making things, improving things, and figuring out how things work. More than anything, I want to make the world a better place. {' '}
+              computation, human-centered technology, AI safety, games, writing, art, and probably too many other things to list here. I like making things, improving things, and figuring out how things work. More than anything, I want to make the world a better place. {' '}
               
             </h2>
             <h2 className="mt-4">
