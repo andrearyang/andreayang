@@ -30,7 +30,7 @@ export async function getStaticProps() {
     if (process.env.NEXT_PHASE !== 'phase-production-build') throw err;
   }
   // Check the board again at most once an hour
-  return { props: { pins }, revalidate: 3600 };
+  return { props: { pins }, revalidate: 60 };
 }
 
 // Repeating pattern of tilts and sizes so the collage feels hand-placed
