@@ -3,6 +3,7 @@ import '../styles/globals.css';
 import Nav from '../components/nav';
 import Layout from '../components/layout';
 
+
 function MyApp({ Component, pageProps }) {
     return (
         <ThemeProvider attribute="class">
